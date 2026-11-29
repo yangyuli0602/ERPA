@@ -1,11 +1,11 @@
 {
-  "version": "8.0.0",
-  "date": "2026-11-28",
+  "version": "8.0.1",
+  "date": "2026-11-29",
   "page_url": "https://github.com/yangyuli0602/ERPA/releases/latest",
-  "size": 117900534,
-  "notes": "v8.0.0 更新",
+  "size": 117876620,
+  "notes": "v8.0.1：软件更名 ERPA，文件名与界面不再有中文；从旧版升级请到下载页手动下载新包",
   "download_urls": [
-    "https://api.github.com/repos/yangyuli0602/ERPA/releases/assets/804564574",
-    "https://github.com/yangyuli0602/ERPA/releases/download/v8.0.0/ERPA_v8.0.0_20261128.zip"
+    "https://api.github.com/repos/yangyuli0602/ERPA/releases/assets/807392534",
+    "https://github.com/yangyuli0602/ERPA/releases/download/v8.0.1/ERPA_v8.0.1_20261129.zip"
   ]
 }
